@@ -15,7 +15,7 @@ cd /challenge/files
 
 > pwn.college{kgXPEzgBf0YBnOMaKx0z_mt-br_.QXycTO2EDL3UTN0czW}
 
-## Multiple Globs
+## Snooping on configurations
 
 ```sh
 flag_getter --key $(cat /home/zardus/.bashrc | grep FLAG | cut -d= -f2)
